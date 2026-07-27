@@ -79,7 +79,7 @@ The application allows users to enter an email message and classify it as:
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_LINK
+git clone https://github.com/Priyahasini1107/Spam_Email_Classifier
 ````
 
 ### 2. Navigate to the project folder
